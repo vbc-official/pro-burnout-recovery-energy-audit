@@ -1,0 +1,17 @@
+{
+  "name": "pro-burnout-recovery-energy-audit",
+  "displayName": "Auditing Energy Drains and Recovering From Chronic Burnout (Kiểm toán hao hụt năng lượng và phục hồi sau kiệt sức nghề nghiệp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-burnout-recovery-energy-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Energy Drains and Recovering From Chronic Burnout | Kiểm toán hao hụt năng lượng và phục hồi sau kiệt sức nghề nghiệp - Cung cấp quy trình kiểm toán năng lượng thực tế và kế",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-burnout-recovery-energy-audit (Kiểm toán hao hụt năng lượng và phục hồi sau kiệt sức nghề nghiệp) to my current task",
+    "Validate inputs and checklist for pro-burnout-recovery-energy-audit"
+  ]
+}
